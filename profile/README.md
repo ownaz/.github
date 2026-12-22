@@ -3,7 +3,7 @@
 <a href="https://ownaz.tech">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="logo-dark.png" />
-    <img src="logo.png" alt="Ownaz Solutions" width="260" />
+    <img src="logo.png" alt="Ownaz Solutions" width="360" />
   </picture>
 </a>
 
